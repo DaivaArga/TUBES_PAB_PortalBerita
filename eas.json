@@ -12,14 +12,14 @@
       "android": {
         "buildType": "apk"
       },
-      "install": {
-        "cmd": "npm install --legacy-peer-deps"
+      "env": {
+        "EAS_BUILD_NPM_INSTALL_ARGS": "--legacy-peer-deps"
       }
     },
     "production": {
       "autoIncrement": true,
-      "install": {
-        "cmd": "npm install --legacy-peer-deps"
+      "env": {
+        "EAS_BUILD_NPM_INSTALL_ARGS": "--legacy-peer-deps"
       }
     }
   },
