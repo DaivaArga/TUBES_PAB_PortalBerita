@@ -11,10 +11,16 @@
     "preview": {
       "android": {
         "buildType": "apk"
+      },
+      "install": {
+        "cmd": "npm install --legacy-peer-deps"
       }
     },
     "production": {
-      "autoIncrement": true
+      "autoIncrement": true,
+      "install": {
+        "cmd": "npm install --legacy-peer-deps"
+      }
     }
   },
   "submit": {
