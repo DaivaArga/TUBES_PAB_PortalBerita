@@ -9,7 +9,7 @@
     "newArchEnabled": true,
     "scheme": "my-scheme",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -21,19 +21,19 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.daivaarga.utsapp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "plugins": [
       "expo-web-browser"
-    ]
-    
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f522f67c-9c06-43b4-a519-193452d2ca0b"
+      }
+    }
   }
 }
