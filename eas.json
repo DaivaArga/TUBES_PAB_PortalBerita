@@ -11,16 +11,10 @@
     "preview": {
       "android": {
         "buildType": "apk"
-      },
-      "env": {
-        "EAS_BUILD_NPM_INSTALL_ARGS": "--legacy-peer-deps"
       }
     },
     "production": {
-      "autoIncrement": true,
-      "env": {
-        "EAS_BUILD_NPM_INSTALL_ARGS": "--legacy-peer-deps"
-      }
+      "autoIncrement": true
     }
   },
   "submit": {
